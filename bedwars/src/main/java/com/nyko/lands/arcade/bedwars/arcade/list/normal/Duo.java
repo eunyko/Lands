@@ -1,0 +1,11 @@
+package com.nyko.lands.arcade.bedwars.arcade.list.normal;
+
+import com.nyko.lands.arcade.bedwars.arcade.Arcade;
+import com.nyko.lands.core.arcade.category.ArcadeCategory;
+
+public class Duo extends Arcade {
+
+    public Duo(String mapsDirectory, Integer minRooms, Integer maxRooms) {
+        super(mapsDirectory, minRooms, maxRooms, ArcadeCategory.BEDWARS_DUO);
+    }
+}

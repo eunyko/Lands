@@ -1,0 +1,6 @@
+name: bedwars
+author: Cássio Martim
+version: 0.0.1
+main: com.minecraft.lands.arcade.bedwars.BedWars
+depend:
+  - SlimeWorldManager

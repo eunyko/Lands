@@ -1,0 +1,12 @@
+worlds:
+    solo-mycogrove:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false

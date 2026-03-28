@@ -1,0 +1,99 @@
+{
+  "name": "Naufragio",
+  "build_limit": 60,
+  "lore": [
+    "Um navio naufragado?",
+    "O que será que houve..."
+  ],
+  "border": {
+    "width": 155,
+    "center_x": 105.493,
+    "center_z": 141.473
+  },
+  "locations": [
+    {
+      "name": "spawn",
+      "x": 100.615,
+      "y": 49,
+      "z": 99.107,
+      "yaw": 0.8,
+      "pitch": 1.8
+    },
+    {
+      "name": "map_limit_pos1",
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    {
+      "name": "map_limit_pos2",
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    {
+      "name": "red_spawn",
+      "x": 117.009,
+      "y": 49,
+      "z": 111.911,
+      "yaw": 40.4,
+      "pitch": 4.2
+    },
+    {
+      "name": "cyan_spawn",
+      "x": 87.210,
+      "y": 49,
+      "z": 100.591,
+      "yaw": -43.7,
+      "pitch": 5
+    },
+    {
+      "name": "gray_spawn",
+      "x": 98.520,
+      "y": 49,
+      "z": 87.252,
+      "yaw": -6.4,
+      "pitch": 5.3
+    },
+    {
+      "name": "pink_spawn",
+      "x": 67.003,
+      "y": 46,
+      "z": 133.329,
+      "yaw": -88.4,
+      "pitch": 0.3
+    },
+    {
+      "name": "orange_spawn",
+      "x": 81.745,
+      "y": 48,
+      "z": 170.821,
+      "yaw": -167.9,
+      "pitch": 4.8
+    },
+    {
+      "name": "blue_spawn",
+      "x": 144.675,
+      "y": 49,
+      "z": 159.206,
+      "yaw": 149.2,
+      "pitch": 4.1
+    },
+    {
+      "name": "yellow_spawn",
+      "x": 107.282,
+      "y": 47,
+      "z": 184.555,
+      "yaw": -176.6,
+      "pitch": 1.5
+    },
+    {
+      "name": "green_spawn",
+      "x": 158.650,
+      "y": 48,
+      "z": 140.705,
+      "yaw": 92.3,
+      "pitch": 4.8
+    }
+  ]
+}

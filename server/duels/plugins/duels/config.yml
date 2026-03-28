@@ -1,0 +1,45 @@
+modes:
+  Soup:
+    directory: soup
+    min: 0
+    max: 0
+  Sumo:
+    directory: sumo
+    min: 0
+    max: 0
+  Simulator:
+    directory: simulator
+    min: 0
+    max: 0
+  UHC:
+    directory: uhc
+    min: 0
+    max: 0
+  Gladiator:
+    directory: gladiator
+    min: 0
+    max: 0
+  NoDebuff:
+    directory: nodebuff
+    min: 0
+    max: 0
+  Boxing:
+    directory: boxing
+    min: 0
+    max: 0
+  Fireball:
+    directory: fireball
+    min: 0
+    max: 0
+  Chamber:
+    directory: chamber
+    min: 0
+    max: 0
+  TheBridge:
+    directory: thebridge
+    min: 0
+    max: 0
+  SkyWars:
+    directory: skywars
+    min: 0
+    max: 0

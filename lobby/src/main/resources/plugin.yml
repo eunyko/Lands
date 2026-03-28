@@ -1,0 +1,4 @@
+name: Lobby
+author: Cássio Martim
+version: 1.0.0
+main: com.minecraft.lands.lobby.Lobby

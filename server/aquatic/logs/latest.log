@@ -1,0 +1,379 @@
+[20:59:07] [Server thread/INFO]: Starting minecraft server version 1.8.8
+[20:59:07] [Server thread/INFO]: Loading properties
+[20:59:07] [Server thread/INFO]: Default game type: SURVIVAL
+[20:59:07] [Server thread/INFO]: This server is running PandaSpigot version git-PandaSpigot-"566e766" (MC: 1.8.8) (Implementing API version 1.8.8-R0.1-SNAPSHOT) (Git: 566e766)
+[20:59:07] [Server thread/INFO]: Debug logging is disabled
+[20:59:07] [Server thread/INFO]: Spigot Timings: true - Verbose: true - Interval: 5m - Length: 60m
+[20:59:07] [Server thread/INFO]: Using 4 threads for Netty based IO
+[20:59:07] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[20:59:07] [Server thread/INFO]: Data value allowed items: 
+[20:59:07] [Server thread/INFO]: Generating keypair
+[20:59:08] [Server thread/INFO]: Starting Minecraft server on *:25576
+[20:59:08] [Server thread/INFO]: Using default channel type
+[20:59:08] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[20:59:08] [Server thread/INFO]: [SlimeWorldManager] Loading SlimeWorldManager v2.2.1
+[20:59:08] [Server thread/INFO]: [SWM] Loading world solo-naufragio.
+[20:59:08] [Server thread/INFO]: [SWM] World solo-naufragio loaded in 79ms.
+[20:59:08] [Server thread/INFO]: [ProtocolLib] Loading ProtocolLib v5.2.0-SNAPSHOT-679
+[20:59:09] [Server thread/INFO]: [Aquatic] Loading Aquatic v0.0.1
+[20:59:09] [Server thread/INFO]: [Aquatic] Iniciando Bukkit...
+[20:59:09] [Server thread/INFO]: [Aquatic] Iniciando Core...
+[20:59:09] [Server thread/INFO]: [Aquatic] Conectando ao MongoDB...
+[20:59:09] [Server thread/INFO]: MongoClient with metadata {"driver": {"name": "mongo-java-driver|sync", "version": "5.1.0"}, "os": {"type": "Windows", "name": "Windows 10", "architecture": "amd64", "version": "10.0"}, "platform": "Java/Oracle Corporation/1.8.0_202-b08"} created with settings MongoClientSettings{readPreference=primary, writeConcern=WriteConcern{w=majority, wTimeout=null ms, journal=null}, retryWrites=true, retryReads=true, readConcern=ReadConcern{level=null}, credential=null, transportSettings=null, commandListeners=[], codecRegistry=ProvidersCodecRegistry{codecProviders=[ValueCodecProvider{}, BsonValueCodecProvider{}, DBRefCodecProvider{}, DBObjectCodecProvider{}, DocumentCodecProvider{}, CollectionCodecProvider{}, IterableCodecProvider{}, MapCodecProvider{}, GeoJsonCodecProvider{}, GridFSFileCodecProvider{}, Jsr310CodecProvider{}, JsonObjectCodecProvider{}, BsonCodecProvider{}, EnumCodecProvider{}, com.mongodb.client.model.mql.ExpressionCodecProvider@46bbab1e, com.mongodb.Jep395RecordCodecProvider@23dc788f, com.mongodb.KotlinCodecProvider@4d6f5051]}, loggerSettings=LoggerSettings{maxDocumentLength=1000}, clusterSettings={hosts=[127.0.0.1:27017], srvServiceName=mongodb, mode=SINGLE, requiredClusterType=UNKNOWN, requiredReplicaSetName='null', serverSelector='null', clusterListeners='[]', serverSelectionTimeout='30000 ms', localThreshold='15 ms'}, socketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=0, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, heartbeatSocketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=10000, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, connectionPoolSettings=ConnectionPoolSettings{maxSize=100, minSize=0, maxWaitTimeMS=120000, maxConnectionLifeTimeMS=0, maxConnectionIdleTimeMS=0, maintenanceInitialDelayMS=0, maintenanceFrequencyMS=60000, connectionPoolListeners=[], maxConnecting=2}, serverSettings=ServerSettings{heartbeatFrequencyMS=10000, minHeartbeatFrequencyMS=500, serverMonitoringMode=AUTO, serverListeners='[]', serverMonitorListeners='[]'}, sslSettings=SslSettings{enabled=false, invalidHostNameAllowed=false, context=null}, applicationName='null', compressorList=[], uuidRepresentation=STANDARD, serverApi=null, autoEncryptionSettings=null, dnsClient=null, inetAddressResolver=null, contextProvider=null}
+[20:59:09] [Server thread/INFO]: [Aquatic] Conexão com MongoDB efetuada com sucesso. (Tempo médio: 136ms)
+[19:59:09] [cluster-ClusterId{value='6784493d47640e0195e38d09', description='null'}-127.0.0.1:27017/INFO]: Monitor thread successfully connected to server with description ServerDescription{address=127.0.0.1:27017, type=STANDALONE, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=21295700}
+[20:59:09] [Server thread/INFO]: [Aquatic] Conectando ao Redis...
+[20:59:09] [Server thread/INFO]: [Aquatic] Conexão com Redis efetuada com sucesso. (Tempo médio: 24ms)
+[20:59:09] [Server thread/INFO]: [Aquatic] Core iniciado com sucesso.
+[20:59:09] [Server thread/INFO]: [Aquatic] Iniciando Water Fight...
+[20:59:09] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v5.2.0-SNAPSHOT-679
+[20:59:09] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[20:59:09] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[20:59:09] [Server thread/WARN]: Whilst this makes it possible to use BungeeCord, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[20:59:09] [Server thread/WARN]: Please see http://www.spigotmc.org/wiki/firewall-guide/ for further information.
+[20:59:09] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[20:59:09] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[20:59:09] [Server thread/INFO]: Preparing level "world"
+[20:59:09] [Server thread/INFO]: -------- World Settings For [world] --------
+[20:59:09] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[20:59:09] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[20:59:09] [Server thread/INFO]: Item Despawn Rate: 6000
+[20:59:09] [Server thread/INFO]: Item Merge Radius: 2.5
+[20:59:09] [Server thread/INFO]: Experience Merge Radius: 3.0
+[20:59:09] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[20:59:09] [Server thread/INFO]: Clear tick list: false
+[20:59:09] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[20:59:09] [Server thread/INFO]: View Distance: 10
+[20:59:09] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[20:59:09] [Server thread/INFO]: Max Entity Collisions: 8
+[20:59:09] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[20:59:09] [Server thread/INFO]: Mob Spawn Range: 4
+[20:59:09] [Server thread/INFO]: Anti X-Ray: true
+[20:59:09] [Server thread/INFO]: 	Engine Mode: 1
+[20:59:09] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[20:59:09] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[20:59:09] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[20:59:09] [Server thread/INFO]: Cane Growth Modifier: 100%
+[20:59:09] [Server thread/INFO]: Melon Growth Modifier: 100%
+[20:59:09] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[20:59:09] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[20:59:09] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[20:59:09] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[20:59:09] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[20:59:09] [Server thread/INFO]: Random Lighting Updates: false
+[20:59:09] [Server thread/INFO]: Max TNT Explosions: 100
+[20:59:09] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[20:59:09] [Server thread/INFO]: Structure Info Saving: true
+[20:59:09] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[20:59:09] [Server thread/INFO]: Sending up to 10 chunks per packet
+[20:59:09] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[20:59:09] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[20:59:09] [Server thread/INFO]: -------- World Settings For [world] --------
+[20:59:09] [Server thread/INFO]: Fix TNT cannons: false
+[20:59:09] [Server thread/INFO]: Water over lava flow speed: 5
+[20:59:09] [Server thread/INFO]: World async lighting: false
+[20:59:09] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[20:59:09] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[20:59:09] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[20:59:09] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[20:59:09] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[20:59:09] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[20:59:09] [Server thread/INFO]: Keep spawn chunk loaded: true
+[20:59:09] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[20:59:09] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[20:59:09] [Server thread/INFO]: Preparing start region for level 0 (Seed: -866549213737584051)
+[20:59:10] [Server thread/INFO]: [SlimeWorldManager] Enabling SlimeWorldManager v2.2.1
+[20:59:10] [Server thread/INFO]: -------- World Settings For [solo-naufragio] --------
+[20:59:10] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[20:59:10] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[20:59:10] [Server thread/INFO]: Item Despawn Rate: 6000
+[20:59:10] [Server thread/INFO]: Item Merge Radius: 2.5
+[20:59:10] [Server thread/INFO]: Experience Merge Radius: 3.0
+[20:59:10] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[20:59:10] [Server thread/INFO]: Clear tick list: false
+[20:59:10] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[20:59:10] [Server thread/INFO]: View Distance: 10
+[20:59:10] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[20:59:10] [Server thread/INFO]: Max Entity Collisions: 8
+[20:59:10] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[20:59:10] [Server thread/INFO]: Mob Spawn Range: 4
+[20:59:10] [Server thread/INFO]: Anti X-Ray: true
+[20:59:10] [Server thread/INFO]: 	Engine Mode: 1
+[20:59:10] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[20:59:10] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[20:59:10] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[20:59:10] [Server thread/INFO]: Cane Growth Modifier: 100%
+[20:59:10] [Server thread/INFO]: Melon Growth Modifier: 100%
+[20:59:10] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[20:59:10] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[20:59:10] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[20:59:10] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[20:59:10] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[20:59:10] [Server thread/INFO]: Random Lighting Updates: false
+[20:59:10] [Server thread/INFO]: Max TNT Explosions: 100
+[20:59:10] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[20:59:10] [Server thread/INFO]: Structure Info Saving: true
+[20:59:10] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[20:59:10] [Server thread/INFO]: Sending up to 10 chunks per packet
+[20:59:10] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[20:59:10] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[20:59:10] [Server thread/INFO]: -------- World Settings For [solo-naufragio] --------
+[20:59:10] [Server thread/INFO]: Fix TNT cannons: false
+[20:59:10] [Server thread/INFO]: Water over lava flow speed: 5
+[20:59:10] [Server thread/INFO]: World async lighting: false
+[20:59:10] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[20:59:10] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[20:59:10] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[20:59:10] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[20:59:10] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[20:59:10] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[20:59:10] [Server thread/INFO]: Keep spawn chunk loaded: true
+[20:59:10] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[20:59:10] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[20:59:10] [Server thread/INFO]: Loading world solo-naufragio
+[20:59:10] [Server thread/INFO]: World solo-naufragio loaded in 1ms.
+[20:59:10] [Server thread/INFO]: [Aquatic] Enabling Aquatic v0.0.1
+[20:59:10] [Server thread/INFO]: [Aquatic] Registrando comandos...
+[20:59:10] [Server thread/INFO]: [Aquatic] Registro de comandos concluído. (Total de comandos registrados: 17 em 64ms)
+[20:59:10] [Server thread/INFO]: [Aquatic] Registrando eventos...
+[20:59:10] [Server thread/INFO]: [Aquatic] Registro de eventos concluído. (Total de eventos registrados: 59 em 134ms)
+[20:59:10] [Server thread/INFO]: [Aquatic] Registrando tasks...
+[20:59:10] [Server thread/INFO]: [Aquatic] Registro de tasks concluído com sucesso. (Total de tasks registradas: 2 em 5ms)
+[20:59:10] [Server thread/INFO]: [Aquatic] Bukkit iniciado com sucesso.
+[20:59:10] [Server thread/INFO]: [Aquatic] Registrando comandos...
+[20:59:10] [Server thread/INFO]: [Aquatic] Registro de comandos concluído. (Total de comandos registrados: 1 em 4ms)
+[20:59:10] [Server thread/INFO]: [Aquatic] Registrando eventos...
+[20:59:10] [Server thread/INFO]: [Aquatic] Registro de eventos concluído. (Total de eventos registrados: 9 em 26ms)
+[20:59:11] [Server thread/INFO]: [Aquatic] Iniciando Solo...
+[20:59:11] [Server thread/INFO]: [Aquatic] [1/1] Iniciando mapa Naufragio...
+[20:59:11] [Server thread/INFO]: [Aquatic] [1/1] Mapa Naufragio iniciado.
+[20:59:11] [Server thread/INFO]: [Aquatic] [Solo/1] Criando arena...
+[20:59:11] [Server thread/INFO]: [SlimeWorldManager] Gerando mundo "solo-naufragio-1" de "solo-naufragio"...
+[20:59:11] [Server thread/INFO]: [SWM] Loading world solo-naufragio.
+[20:59:11] [Server thread/INFO]: [SWM] World solo-naufragio loaded in 7ms.
+[20:59:11] [Server thread/INFO]: [Aquatic] Modo de jogo Solo iniciado com sucesso.
+[20:59:11] [Server thread/INFO]: [Aquatic] Water Fight iniciado com sucesso.
+[20:59:11] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[20:59:11] [Server thread/INFO]: Done (1,230s)! For help, type "help" or "?"
+[20:59:11] [Server thread/INFO]: Timings Reset
+[20:59:11] [Server thread/INFO]: -------- World Settings For [solo-naufragio-1] --------
+[20:59:11] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[20:59:11] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[20:59:11] [Server thread/INFO]: Item Despawn Rate: 6000
+[20:59:11] [Server thread/INFO]: Item Merge Radius: 2.5
+[20:59:11] [Server thread/INFO]: Experience Merge Radius: 3.0
+[20:59:11] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[20:59:11] [Server thread/INFO]: Clear tick list: false
+[20:59:11] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[20:59:11] [Server thread/INFO]: View Distance: 10
+[20:59:11] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[20:59:11] [Server thread/INFO]: Max Entity Collisions: 8
+[20:59:11] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[20:59:11] [Server thread/INFO]: Mob Spawn Range: 4
+[20:59:11] [Server thread/INFO]: Anti X-Ray: true
+[20:59:11] [Server thread/INFO]: 	Engine Mode: 1
+[20:59:11] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[20:59:11] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[20:59:11] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Cane Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Melon Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Random Lighting Updates: false
+[20:59:11] [Server thread/INFO]: Max TNT Explosions: 100
+[20:59:11] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[20:59:11] [Server thread/INFO]: Structure Info Saving: true
+[20:59:11] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[20:59:11] [Server thread/INFO]: Sending up to 10 chunks per packet
+[20:59:11] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[20:59:11] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[20:59:11] [Server thread/INFO]: -------- World Settings For [solo-naufragio-1] --------
+[20:59:11] [Server thread/INFO]: Fix TNT cannons: false
+[20:59:11] [Server thread/INFO]: Water over lava flow speed: 5
+[20:59:11] [Server thread/INFO]: World async lighting: false
+[20:59:11] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[20:59:11] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[20:59:11] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[20:59:11] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[20:59:11] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[20:59:11] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[20:59:11] [Server thread/INFO]: Keep spawn chunk loaded: true
+[20:59:11] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[20:59:11] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[20:59:11] [Server thread/INFO]: Loading world solo-naufragio-1
+[20:59:11] [Server thread/INFO]: World solo-naufragio-1 loaded in 0ms.
+[20:59:11] [Server thread/INFO]: [Aquatic] [Solo/1] Arena criada com sucesso. (Tempo médio: 138ms)
+[20:59:11] [Server thread/INFO]: [SlimeWorldManager] Mundo "solo-naufragio-1" carregado e gerado em 134ms.
+[19:59:11] [Craft Scheduler Thread - 0/INFO]: [Aquatic] [Solo] Gerando 3 arenas...
+[19:59:11] [Craft Scheduler Thread - 0/INFO]: [Aquatic] [Solo/2] Criando arena...
+[19:59:11] [Craft Scheduler Thread - 0/INFO]: [SlimeWorldManager] Gerando mundo "solo-naufragio-2" de "solo-naufragio"...
+[19:59:11] [Craft Scheduler Thread - 0/INFO]: [Aquatic] [Solo/3] Criando arena...
+[19:59:11] [Craft Scheduler Thread - 0/INFO]: [SlimeWorldManager] Gerando mundo "solo-naufragio-3" de "solo-naufragio"...
+[19:59:11] [Craft Scheduler Thread - 0/INFO]: [Aquatic] [Solo/4] Criando arena...
+[19:59:11] [Craft Scheduler Thread - 0/INFO]: [SlimeWorldManager] Gerando mundo "solo-naufragio-4" de "solo-naufragio"...
+[19:59:11] [Craft Scheduler Thread - 0/INFO]: [Aquatic] [Solo] 3 arenas foram geradas.
+[20:59:11] [Server thread/INFO]: -------- World Settings For [solo-naufragio-2] --------
+[20:59:11] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[20:59:11] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[20:59:11] [Server thread/INFO]: Item Despawn Rate: 6000
+[20:59:11] [Server thread/INFO]: Item Merge Radius: 2.5
+[20:59:11] [Server thread/INFO]: Experience Merge Radius: 3.0
+[20:59:11] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[20:59:11] [Server thread/INFO]: Clear tick list: false
+[20:59:11] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[20:59:11] [Server thread/INFO]: View Distance: 10
+[20:59:11] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[20:59:11] [Server thread/INFO]: Max Entity Collisions: 8
+[20:59:11] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[20:59:11] [Server thread/INFO]: Mob Spawn Range: 4
+[20:59:11] [Server thread/INFO]: Anti X-Ray: true
+[20:59:11] [Server thread/INFO]: 	Engine Mode: 1
+[20:59:11] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[20:59:11] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[20:59:11] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Cane Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Melon Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Random Lighting Updates: false
+[20:59:11] [Server thread/INFO]: Max TNT Explosions: 100
+[20:59:11] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[20:59:11] [Server thread/INFO]: Structure Info Saving: true
+[20:59:11] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[20:59:11] [Server thread/INFO]: Sending up to 10 chunks per packet
+[20:59:11] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[20:59:11] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[20:59:11] [Server thread/INFO]: -------- World Settings For [solo-naufragio-2] --------
+[20:59:11] [Server thread/INFO]: Fix TNT cannons: false
+[20:59:11] [Server thread/INFO]: Water over lava flow speed: 5
+[20:59:11] [Server thread/INFO]: World async lighting: false
+[20:59:11] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[20:59:11] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[20:59:11] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[20:59:11] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[20:59:11] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[20:59:11] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[20:59:11] [Server thread/INFO]: Keep spawn chunk loaded: true
+[20:59:11] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[20:59:11] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[20:59:11] [Server thread/INFO]: Loading world solo-naufragio-2
+[20:59:11] [Server thread/INFO]: World solo-naufragio-2 loaded in 0ms.
+[20:59:11] [Server thread/INFO]: [Aquatic] [Solo/2] Arena criada com sucesso. (Tempo médio: 119ms)
+[20:59:11] [Server thread/INFO]: [SlimeWorldManager] Mundo "solo-naufragio-2" carregado e gerado em 120ms.
+[20:59:11] [Server thread/INFO]: -------- World Settings For [solo-naufragio-4] --------
+[20:59:11] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[20:59:11] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[20:59:11] [Server thread/INFO]: Item Despawn Rate: 6000
+[20:59:11] [Server thread/INFO]: Item Merge Radius: 2.5
+[20:59:11] [Server thread/INFO]: Experience Merge Radius: 3.0
+[20:59:11] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[20:59:11] [Server thread/INFO]: Clear tick list: false
+[20:59:11] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[20:59:11] [Server thread/INFO]: View Distance: 10
+[20:59:11] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[20:59:11] [Server thread/INFO]: Max Entity Collisions: 8
+[20:59:11] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[20:59:11] [Server thread/INFO]: Mob Spawn Range: 4
+[20:59:11] [Server thread/INFO]: Anti X-Ray: true
+[20:59:11] [Server thread/INFO]: 	Engine Mode: 1
+[20:59:11] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[20:59:11] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[20:59:11] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Cane Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Melon Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Random Lighting Updates: false
+[20:59:11] [Server thread/INFO]: Max TNT Explosions: 100
+[20:59:11] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[20:59:11] [Server thread/INFO]: Structure Info Saving: true
+[20:59:11] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[20:59:11] [Server thread/INFO]: Sending up to 10 chunks per packet
+[20:59:11] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[20:59:11] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[20:59:11] [Server thread/INFO]: -------- World Settings For [solo-naufragio-4] --------
+[20:59:11] [Server thread/INFO]: Fix TNT cannons: false
+[20:59:11] [Server thread/INFO]: Water over lava flow speed: 5
+[20:59:11] [Server thread/INFO]: World async lighting: false
+[20:59:11] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[20:59:11] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[20:59:11] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[20:59:11] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[20:59:11] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[20:59:11] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[20:59:11] [Server thread/INFO]: Keep spawn chunk loaded: true
+[20:59:11] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[20:59:11] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[20:59:11] [Server thread/INFO]: Loading world solo-naufragio-4
+[20:59:11] [Server thread/INFO]: World solo-naufragio-4 loaded in 0ms.
+[20:59:11] [Server thread/INFO]: [Aquatic] [Solo/4] Arena criada com sucesso. (Tempo médio: 135ms)
+[20:59:11] [Server thread/INFO]: [SlimeWorldManager] Mundo "solo-naufragio-4" carregado e gerado em 135ms.
+[20:59:11] [Server thread/INFO]: -------- World Settings For [solo-naufragio-3] --------
+[20:59:11] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[20:59:11] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[20:59:11] [Server thread/INFO]: Item Despawn Rate: 6000
+[20:59:11] [Server thread/INFO]: Item Merge Radius: 2.5
+[20:59:11] [Server thread/INFO]: Experience Merge Radius: 3.0
+[20:59:11] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[20:59:11] [Server thread/INFO]: Clear tick list: false
+[20:59:11] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[20:59:11] [Server thread/INFO]: View Distance: 10
+[20:59:11] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[20:59:11] [Server thread/INFO]: Max Entity Collisions: 8
+[20:59:11] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[20:59:11] [Server thread/INFO]: Mob Spawn Range: 4
+[20:59:11] [Server thread/INFO]: Anti X-Ray: true
+[20:59:11] [Server thread/INFO]: 	Engine Mode: 1
+[20:59:11] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[20:59:11] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[20:59:11] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Cane Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Melon Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[20:59:11] [Server thread/INFO]: Random Lighting Updates: false
+[20:59:11] [Server thread/INFO]: Max TNT Explosions: 100
+[20:59:11] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[20:59:11] [Server thread/INFO]: Structure Info Saving: true
+[20:59:11] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[20:59:11] [Server thread/INFO]: Sending up to 10 chunks per packet
+[20:59:11] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[20:59:11] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[20:59:11] [Server thread/INFO]: -------- World Settings For [solo-naufragio-3] --------
+[20:59:11] [Server thread/INFO]: Fix TNT cannons: false
+[20:59:11] [Server thread/INFO]: Water over lava flow speed: 5
+[20:59:11] [Server thread/INFO]: World async lighting: false
+[20:59:11] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[20:59:11] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[20:59:11] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[20:59:11] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[20:59:11] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[20:59:11] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[20:59:11] [Server thread/INFO]: Keep spawn chunk loaded: true
+[20:59:11] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[20:59:11] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[20:59:11] [Server thread/INFO]: Loading world solo-naufragio-3
+[20:59:11] [Server thread/INFO]: World solo-naufragio-3 loaded in 0ms.
+[20:59:11] [Server thread/INFO]: [Aquatic] [Solo/3] Arena criada com sucesso. (Tempo médio: 200ms)
+[20:59:11] [Server thread/INFO]: [SlimeWorldManager] Mundo "solo-naufragio-3" carregado e gerado em 200ms.
+[19:59:23] [ForkJoinPool.commonPool-worker-1/INFO]: [Search] Filtrando yeee2 para 0300ef8b-2dbc-4dc7-bf34-e37b70a04fde
+[19:59:24] [User Authenticator #1/INFO]: [Aquatic] [Account] Conta de CassioMartim iniciada. (Tempo: 2ms)
+[20:59:24] [Server thread/INFO]: [Aquatic] CassioMartim entrou no servidor.
+[19:59:28] [Craft Scheduler Thread - 1/INFO]: [Aquatic] [Solo/yeee2/Naufragio] A partida foi iniciada com 1 jogadores!
+[20:59:36] [Server thread/INFO]: [Aquatic] Vidas restantes de Vermelho: 2
+[20:59:43] [Server thread/INFO]: [Aquatic] Vidas restantes de Vermelho: 1
+[20:59:49] [Server thread/INFO]: [Aquatic] Vidas restantes de Vermelho: 0
+[21:00:00] [Server thread/INFO]: CassioMartim executou: /l
+[20:00:05] [Thread-2/INFO]: Stopping server

@@ -1,0 +1,93 @@
+enforce_secure_profile: false
+listeners:
+- query_port: 25565
+  motd: '&eLands Bungee'
+  tab_list: GLOBAL_PING
+  query_enabled: false
+  proxy_protocol: false
+  forced_hosts:
+    pvp.md-5.net: pvp
+  ping_passthrough: false
+  priorities:
+  - hub
+  - auth
+  bind_local_address: true
+  host: 0.0.0.0:25565
+  max_players: 500
+  tab_size: 100
+  force_default_server: false
+remote_ping_cache: -1
+network_compression_threshold: 256
+permissions:
+  default:
+  - bungeecord.command.server
+  - bungeecord.command.list
+  admin:
+  - bungeecord.command.alert
+  - bungeecord.command.end
+  - bungeecord.command.ip
+  - bungeecord.command.reload
+  - bungeecord.command.kick
+log_pings: true
+connection_throttle_limit: 3
+server_connect_timeout: 5000
+timeout: 30000
+player_limit: -1
+prevent_proxy_connections: false
+ip_forward: true
+groups:
+  md_5:
+  - admin
+remote_ping_timeout: 5000
+connection_throttle: 4000
+log_commands: true
+stats: e6c467ee-5870-42e9-9ec3-b857880bcf0b
+online_mode: true
+forge_support: true
+disabled_commands:
+- disabledcommandhere
+servers:
+  hub:
+    motd: '&eLands Hub 1'
+    address: localhost:25566
+    restricted: false
+  auth:
+    motd: '&eLands Auth 1'
+    address: localhost:25567
+    restricted: false
+  hub-duels:
+    motd: '&eLands Hub Duels 1'
+    address: localhost:25568
+    restricted: false
+  duels:
+    motd: '&eLands Duels 1'
+    address: localhost:25569
+    restricted: false
+  hub-pvp:
+    motd: '&eLands PvP 1'
+    address: localhost:25570
+    restricted: false
+  pvp:
+    motd: '&eLands PvP 1'
+    address: localhost:25571
+    restricted: false
+  hub-bedwars:
+    motd: '&eLands BedWars 1'
+    address: localhost:25572
+    restricted: false
+  bedwars-1:
+    motd: '&eLands BedWars 1'
+    address: localhost:25573
+    restricted: false
+  bedwars-2:
+    motd: '&eLands BedWars 2'
+    address: localhost:25574
+    restricted: false
+  hub-aquatic:
+    motd: '&eLands Aquatic 1'
+    address: localhost:25575
+    restricted: false
+  aquatic:
+    motd: '&eLands Aquatic'
+    address: localhost:25576
+    restricted: false

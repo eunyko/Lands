@@ -1,0 +1,155 @@
+worlds:
+    solo-mycogrove:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false
+    solo-desert:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false
+    solo-caribbean:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false
+    solo-ocean:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false
+    solo-pitstop:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false
+    solo-dojo:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false
+    solo-magical:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false
+    duo-mycogrove:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false
+    trio-ocean:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false
+    quartet-ocean:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false
+    soloversus-ocean:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false
+    duoversus-ocean:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false
+    trioversus-ocean:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false
+    quartetversus-ocean:
+        source: file
+        spawn: 100, 100, 100
+        difficulty: normal
+        allowMonsters: false
+        allowAnimals: false
+        pvp: true
+        environment: NORMAL
+        worldType: DEFAULT
+        loadOnStartup: true
+        readOnly: false

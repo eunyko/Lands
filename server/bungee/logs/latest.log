@@ -1,0 +1,67 @@
+[18:51:14] [main/INFO]: Using standard Java JCE cipher.
+[18:51:14] [main/INFO]: Using standard Java compressor.
+[18:51:14] [main/INFO]: Enabled Zartema version git:Zartema-Bootstrap:1.19-R0.1-SNAPSHOT:eda3e87:unknown
+[18:51:14] [main/WARN]: Couldn't detect bungee version. Custom build?
+[18:51:14] [main/INFO] [Core]: Iniciando Bungee...
+[18:51:14] [main/INFO] [Core]: Iniciando Core...
+[18:51:14] [main/INFO] [Core]: Conectando ao MongoDB...
+[18:51:14] [main/INFO] [org.mongodb.driver.client]: MongoClient with metadata {"driver": {"name": "mongo-java-driver|sync", "version": "5.1.0"}, "os": {"type": "Windows", "name": "Windows 10", "architecture": "amd64", "version": "10.0"}, "platform": "Java/Oracle Corporation/1.8.0_202-b08"} created with settings MongoClientSettings{readPreference=primary, writeConcern=WriteConcern{w=majority, wTimeout=null ms, journal=null}, retryWrites=true, retryReads=true, readConcern=ReadConcern{level=null}, credential=null, transportSettings=null, commandListeners=[], codecRegistry=ProvidersCodecRegistry{codecProviders=[ValueCodecProvider{}, BsonValueCodecProvider{}, DBRefCodecProvider{}, DBObjectCodecProvider{}, DocumentCodecProvider{}, CollectionCodecProvider{}, IterableCodecProvider{}, MapCodecProvider{}, GeoJsonCodecProvider{}, GridFSFileCodecProvider{}, Jsr310CodecProvider{}, JsonObjectCodecProvider{}, BsonCodecProvider{}, EnumCodecProvider{}, com.mongodb.client.model.mql.ExpressionCodecProvider@6cfcd46d, com.mongodb.Jep395RecordCodecProvider@52045dbe, com.mongodb.KotlinCodecProvider@674658f7]}, loggerSettings=LoggerSettings{maxDocumentLength=1000}, clusterSettings={hosts=[127.0.0.1:27017], srvServiceName=mongodb, mode=SINGLE, requiredClusterType=UNKNOWN, requiredReplicaSetName='null', serverSelector='null', clusterListeners='[]', serverSelectionTimeout='30000 ms', localThreshold='15 ms'}, socketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=0, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, heartbeatSocketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=10000, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, connectionPoolSettings=ConnectionPoolSettings{maxSize=100, minSize=0, maxWaitTimeMS=120000, maxConnectionLifeTimeMS=0, maxConnectionIdleTimeMS=0, maintenanceInitialDelayMS=0, maintenanceFrequencyMS=60000, connectionPoolListeners=[], maxConnecting=2}, serverSettings=ServerSettings{heartbeatFrequencyMS=10000, minHeartbeatFrequencyMS=500, serverMonitoringMode=AUTO, serverListeners='[]', serverMonitorListeners='[]'}, sslSettings=SslSettings{enabled=false, invalidHostNameAllowed=false, context=null}, applicationName='null', compressorList=[], uuidRepresentation=STANDARD, serverApi=null, autoEncryptionSettings=null, dnsClient=null, inetAddressResolver=null, contextProvider=null}
+[18:51:14] [main/INFO] [Core]: Conexão com MongoDB efetuada com sucesso. (Tempo médio: 176ms)
+[18:51:14] [main/INFO] [Core]: Conectando ao Redis...
+[18:51:14] [main/INFO] [Core]: Conexão com Redis efetuada com sucesso. (Tempo médio: 23ms)
+[18:51:14] [cluster-ClusterId{value='67842b426309e1194c7e9cd2', description='null'}-127.0.0.1:27017/INFO] [org.mongodb.driver.cluster]: Monitor thread successfully connected to server with description ServerDescription{address=127.0.0.1:27017, type=STANDALONE, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=61394800}
+[18:51:14] [main/INFO] [Core]: Core iniciado com sucesso.
+[18:51:15] [main/INFO]: Loaded plugin Core version 0.0.1 by Cássio Martim
+[18:51:15] [main/INFO] [Core]: Registrando comandos...
+[18:51:15] [main/INFO] [Core]: Registro de comandos concluído. (Total de comandos registrados: 15 em 42ms)
+[18:51:15] [main/INFO] [Core]: Registrando eventos...
+[18:51:15] [main/INFO] [Core]: Registro de eventos concluído. (Total de eventos registrados: 13 em 48ms)
+[18:51:19] [Javacord - Central ExecutorService - 1/INFO] [Core]: [Discord] Os serviços foram iniciados.
+[18:51:19] [main/INFO] [Core]: [Slash] Registrando comandos...
+[18:51:19] [main/INFO] [Core]: [Slash] Registro de comandos concluído. (1 comandos registrados)
+[18:51:19] [main/INFO] [Core]: Bungee iniciado com sucesso.
+[18:51:19] [main/INFO]: Enabled plugin Core version 0.0.1 by Cássio Martim
+[18:51:19] [Netty Boss IO Thread #0/INFO]: Listening on /0.0.0.0:25565
+[18:51:19] [Javacord - Central ExecutorService - 1/INFO] [Core]: [Slash/Server] Comando "conta" registrado.
+[18:51:24] [Core Pool Thread #1/WARN]: Plugin listener com.minecraft.lands.core.bungee.listener.BungeeListener took 285ms to process event com.minecraft.lands.core.bungee.event.list.update.UpdateEvent@2a509c20!
+[18:51:24] [Core Pool Thread #1/WARN]: Event com.minecraft.lands.core.bungee.event.list.update.UpdateEvent@2a509c20 took 285ms to process!
+[18:52:49] [Netty Worker IO Thread #0/WARN]: Event ConnectionInitEvent(remoteAddress=/127.0.0.1:64243, listener=ListenerInfo(socketAddress=/0.0.0.0:25565, motd=Lands Bungee, maxPlayers=500, tabListSize=100, serverPriority=[hub, auth], forceDefault=false, forcedHosts={pvp.md-5.net=pvp}, tabListType=GLOBAL_PING, setLocalAddress=true, pingPassthrough=false, queryPort=25565, queryEnabled=false, proxyProtocol=false), isCancelled=false) took 317ms to process!
+[18:52:49] [Netty Worker IO Thread #0/INFO]: [/127.0.0.1:64243] <-> InitialHandler has pinged
+[18:52:50] [Netty Worker IO Thread #1/INFO]: [/127.0.0.1:64257] <-> InitialHandler has connected
+[18:52:57] [Netty Worker IO Thread #1/INFO]: [CassioMartim|/127.0.0.1:64257] <-> ServerConnector [hub] has connected
+[18:52:57] [ForkJoinPool.commonPool-worker-2/INFO] [Core]: CassioMartim entrou no servidor.
+[18:53:31] [Core Pool Thread #0/INFO] [Core]: [SR] CassioMartim acessou o servidor Water Fight.
+[18:53:33] [Netty Worker IO Thread #1/WARN]: Error occurred processing connection for CassioMartim AnnotatedConnectException : Connection refused: no further information: localhost/127.0.0.1:25576
+[18:53:38] [Core Pool Thread #0/INFO] [Core]: [SR] CassioMartim acessou o servidor Water Fight.
+[18:53:40] [Netty Worker IO Thread #1/WARN]: Error occurred processing connection for CassioMartim AnnotatedConnectException : Connection refused: no further information: localhost/127.0.0.1:25576
+[18:54:08] [Core Pool Thread #0/INFO] [Core]: [SR] CassioMartim acessou o servidor Water Fight.
+[18:54:10] [Netty Worker IO Thread #1/WARN]: Error occurred processing connection for CassioMartim AnnotatedConnectException : Connection refused: no further information: localhost/127.0.0.1:25576
+[20:55:06] [Core Pool Thread #0/INFO] [Core]: [SR] CassioMartim acessou o servidor Water Fight.
+[20:55:06] [Netty Worker IO Thread #1/INFO]: [CassioMartim|/127.0.0.1:64257] <-> ServerConnector [aquatic] has connected
+[20:55:10] [Netty Worker IO Thread #1/INFO]: [/127.0.0.1:64257|CassioMartim] <-> DownstreamBridge <-> [hub] has disconnected
+[20:58:13] [Core Pool Thread #0/INFO] [Core]: [SR] CassioMartim acessou o servidor Lands.
+[20:58:13] [Netty Worker IO Thread #1/INFO]: [CassioMartim|/127.0.0.1:64257] <-> ServerConnector [hub] has connected
+[20:58:13] [Netty Worker IO Thread #1/WARN]: [/127.0.0.1:64257|CassioMartim] <-> DownstreamBridge <-> [aquatic] - IOException: Uma conexão estabelecida foi anulada pelo software no computador host
+[20:58:13] [Netty Worker IO Thread #1/INFO]: [CassioMartim] disconnected with: The server you were previously on went down, you have been connected to a fallback server
+[20:58:13] [Netty Worker IO Thread #1/INFO]: [/127.0.0.1:64257|CassioMartim] -> UpstreamBridge has disconnected
+[20:58:13] [Netty Worker IO Thread #1/INFO]: [/127.0.0.1:64257|CassioMartim] <-> DownstreamBridge <-> [aquatic] has disconnected
+[20:58:13] [Netty Worker IO Thread #1/WARN]: No client connected for pending server!
+[20:58:13] [Netty Worker IO Thread #1/INFO]: [CassioMartim|/127.0.0.1:64257] <-> ServerConnector [hub] has disconnected
+[20:59:13] [Netty Worker IO Thread #2/INFO]: [/127.0.0.1:65367] <-> InitialHandler has connected
+[20:59:20] [Netty Worker IO Thread #2/INFO]: [CassioMartim|/127.0.0.1:65367] <-> ServerConnector [hub] has connected
+[20:59:20] [ForkJoinPool.commonPool-worker-1/INFO] [Core]: CassioMartim entrou no servidor.
+[20:59:23] [Core Pool Thread #0/INFO] [Core]: [SR] CassioMartim acessou o servidor Water Fight.
+[20:59:23] [Netty Worker IO Thread #2/INFO]: [CassioMartim|/127.0.0.1:65367] <-> ServerConnector [aquatic] has connected
+[20:59:24] [Netty Worker IO Thread #2/INFO]: [/127.0.0.1:65367|CassioMartim] <-> DownstreamBridge <-> [hub] has disconnected
+[21:00:00] [Core Pool Thread #0/WARN] [Core]: Conexão não efetuada. O servidor requisitado não foi encontrado.
+[21:00:05] [Core Pool Thread #0/WARN] [Core]: Conexão não efetuada. O servidor requisitado não foi encontrado.
+[21:00:05] [Netty Worker IO Thread #2/INFO]: [CassioMartim] disconnected with: LANDS
+
+Os servidores foram fechados no momento.
+Tente entrar novamente mais tarde!
+
+Para dúvidas, consulte: www.landsmc.com
+[21:00:05] [Netty Worker IO Thread #2/INFO]: [/127.0.0.1:65367|CassioMartim] -> UpstreamBridge has disconnected
+[21:00:05] [Netty Worker IO Thread #2/INFO]: [/127.0.0.1:65367|CassioMartim] <-> DownstreamBridge <-> [aquatic] has disconnected
+[21:00:05] [Thread-11/INFO]: Closing listener [id: 0xb5c4d44a, L:/0:0:0:0:0:0:0:0:25565]
+[21:00:05] [ReadingThread/INFO] [org.javacord.core.util.gateway.DiscordWebSocketAdapter]: Websocket closed with reason 'unknown' and code NORMAL (1000) by client!
